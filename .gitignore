@@ -1,0 +1,44 @@
+# Entornos virtuales
+.venv/
+venv/
+env/
+
+# Archivos compilados de Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Variables de entorno y credenciales
+.env
+.env.*
+!.env.example
+
+# Configuración de Visual Studio Code
+.vscode/
+
+# Archivos locales de Flask
+instance/
+.webassets-cache/
+
+# Bases de datos locales SQLite
+*.db
+*.sqlite
+*.sqlite3
+
+# Archivos de registro
+*.log
+
+# Caché y pruebas
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Archivos de compilación
+build/
+dist/
+*.egg-info/
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
